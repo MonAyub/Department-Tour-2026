@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="sky6" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="60%" stop-color="#bae6fd"/>
+      <stop offset="100%" stop-color="#ecfeff"/>
+    </linearGradient>
+    <linearGradient id="sea6" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0369a1"/>
+      <stop offset="55%" stop-color="#0d9488"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <linearGradient id="hill6" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#16a34a"/>
+      <stop offset="100%" stop-color="#065f46"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="315" fill="url(#sky6)"/>
+  <circle cx="590" cy="110" r="44" fill="#fef08a"/>
+  <circle cx="590" cy="110" r="76" fill="#fef08a" opacity="0.22"/>
+  <!-- Sea -->
+  <rect y="280" width="800" height="175" fill="url(#sea6)"/>
+  <!-- Gentle sea shimmer -->
+  <g stroke="#ccfbf1" stroke-width="2.5" opacity="0.45" stroke-linecap="round">
+    <line x1="420" y1="315" x2="530" y2="315"/>
+    <line x1="480" y1="342" x2="620" y2="342"/>
+    <line x1="540" y1="370" x2="690" y2="370"/>
+  </g>
+  <!-- Lush green seaside hill on left -->
+  <path d="M0,120 Q150,135 280,220 Q360,275 430,315 L0,335 Z" fill="url(#hill6)"/>
+  <path d="M0,210 Q140,225 290,305 L0,340 Z" fill="#15803d" opacity="0.8"/>
+  <!-- Sandy curved bay -->
+  <path d="M0,335 Q210,360 390,418 Q580,475 800,435 L800,600 L0,600 Z" fill="#f6d59a"/>
+  <path d="M0,335 Q210,360 390,418 Q580,475 800,435 L800,449 Q580,490 390,432 Q210,374 0,349 Z" fill="#ffffff" opacity="0.82"/>
+  <!-- Lush palm/citrus grove silhouettes along shoreline -->
+  <g fill="#14532d">
+    <circle cx="85" cy="290" r="42"/>
+    <circle cx="145" cy="308" r="38"/>
+    <circle cx="205" cy="328" r="32"/>
+  </g>
+  <g stroke="#78350f" stroke-width="8" fill="none" stroke-linecap="round">
+    <path d="M75,465 Q95,355 120,270"/>
+    <path d="M165,485 Q172,385 190,305"/>
+  </g>
+  <g fill="#166534">
+    <path d="M120,270 Q70,245 45,275 Q85,268 120,270 Z"/>
+    <path d="M120,270 Q115,215 155,228 Q135,248 120,270 Z"/>
+    <path d="M120,270 Q175,248 188,285 Q150,272 120,270 Z"/>
+    <path d="M190,305 Q150,280 128,305 Q160,300 190,305 Z"/>
+    <path d="M190,305 Q205,255 238,272 Q215,292 190,305 Z"/>
+    <path d="M190,305 Q245,295 258,328 Q220,312 190,305 Z"/>
+  </g>
+</svg>

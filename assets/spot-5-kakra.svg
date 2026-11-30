@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#bae6fd"/>
+      <stop offset="100%" stop-color="#fef3c7"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="65%" stop-color="#0d9488"/>
+      <stop offset="100%" stop-color="#5eead4"/>
+    </linearGradient>
+    <linearGradient id="sand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="55%" stop-color="#f5d08a"/>
+      <stop offset="100%" stop-color="#d9a05b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="310" fill="url(#sky)"/>
+  <circle cx="640" cy="95" r="46" fill="#fef08a" opacity="0.9"/>
+  <circle cx="640" cy="95" r="72" fill="#fef08a" opacity="0.25"/>
+  <!-- Soft clouds -->
+  <g fill="#ffffff" opacity="0.75">
+    <ellipse cx="170" cy="85" rx="68" ry="22"/>
+    <ellipse cx="215" cy="78" rx="45" ry="18"/>
+    <ellipse cx="430" cy="115" rx="76" ry="20"/>
+    <ellipse cx="475" cy="108" rx="48" ry="16"/>
+  </g>
+  <!-- Distant shoreline hills -->
+  <path d="M0,255 Q120,210 260,248 T520,242 Q660,220 800,250 L800,265 L0,265 Z" fill="#0f766e" opacity="0.45"/>
+  <!-- Sea -->
+  <rect y="258" width="800" height="142" fill="url(#sea)"/>
+  <!-- Foam & waves -->
+  <path d="M0,335 Q140,318 280,338 T560,332 T800,340 L800,400 L0,400 Z" fill="#99f6e4" opacity="0.55"/>
+  <!-- Golden beach sand -->
+  <path d="M0,378 Q220,348 470,375 T800,362 L800,600 L0,600 Z" fill="url(#sand)"/>
+  <path d="M0,378 Q220,348 470,375 T800,362 L800,378 Q560,395 320,382 T0,394 Z" fill="#ffffff" opacity="0.82"/>
+  <!-- Wet sand reflection -->
+  <path d="M0,395 Q240,375 490,396 T800,385 L800,432 Q540,445 280,425 T0,438 Z" fill="#e2b478" opacity="0.5"/>
+  <!-- Red Crabs (Kakra Beach) -->
+  <g transform="translate(230,485)">
+    <ellipse cx="0" cy="14" rx="34" ry="8" fill="#7c2d12" opacity="0.22"/>
+    <path d="M-24,4 C-38,-6 -42,-18 -34,-24 C-28,-18 -24,-10 -18,-4" fill="none" stroke="#dc2626" stroke-width="5" stroke-linecap="round"/>
+    <path d="M24,4 C38,-6 42,-18 34,-24 C28,-18 24,-10 18,-4" fill="none" stroke="#dc2626" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-24,6 L-44,14 M-22,12 L-40,24 M24,6 L44,14 M22,12 L40,24" stroke="#b91c1c" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="0" cy="4" rx="26" ry="17" fill="#ef4444"/>
+    <ellipse cx="-5" cy="-2" rx="14" ry="7" fill="#fca5a5" opacity="0.45"/>
+    <circle cx="-9" cy="-12" r="3.5" fill="#1e293b"/>
+    <circle cx="9" cy="-12" r="3.5" fill="#1e293b"/>
+  </g>
+  <g transform="translate(515,455) scale(0.76)">
+    <ellipse cx="0" cy="14" rx="34" ry="8" fill="#7c2d12" opacity="0.22"/>
+    <path d="M-24,4 C-38,-6 -42,-18 -34,-24 M24,4 C38,-6 42,-18 34,-24" fill="none" stroke="#dc2626" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-24,6 L-44,14 M-22,12 L-40,24 M24,6 L44,14 M22,12 L40,24" stroke="#b91c1c" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="0" cy="4" rx="26" ry="17" fill="#ef4444"/>
+    <circle cx="-9" cy="-12" r="3.5" fill="#1e293b"/>
+    <circle cx="9" cy="-12" r="3.5" fill="#1e293b"/>
+  </g>
+  <g transform="translate(650,520) scale(0.58)">
+    <ellipse cx="0" cy="14" rx="34" ry="8" fill="#7c2d12" opacity="0.22"/>
+    <path d="M-24,4 C-38,-6 -42,-18 -34,-24 M24,4 C38,-6 42,-18 34,-24" fill="none" stroke="#dc2626" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-24,6 L-44,14 M24,6 L44,14" stroke="#b91c1c" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="0" cy="4" rx="26" ry="17" fill="#dc2626"/>
+    <circle cx="-9" cy="-12" r="3.5" fill="#1e293b"/>
+    <circle cx="9" cy="-12" r="3.5" fill="#1e293b"/>
+  </g>
+  <!-- Seashells -->
+  <g fill="#fff7ed" stroke="#d97706" stroke-width="1.5" opacity="0.9">
+    <path d="M110,515 Q125,495 140,515 Q125,523 110,515 Z"/>
+    <path d="M395,532 Q408,516 420,532 Q408,539 395,532 Z"/>
+  </g>
+</svg>

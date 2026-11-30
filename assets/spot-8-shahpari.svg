@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="sky8" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="42%" stop-color="#f97316"/>
+      <stop offset="78%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+    <linearGradient id="sea8" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="45%" stop-color="#0369a1"/>
+      <stop offset="100%" stop-color="#082f49"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="330" fill="url(#sky8)"/>
+  <!-- Golden setting sun -->
+  <circle cx="480" cy="240" r="56" fill="#fef08a" opacity="0.95"/>
+  <circle cx="480" cy="240" r="98" fill="#fb923c" opacity="0.28"/>
+  <!-- Misty Myanmar mountain ranges across the Naf / Bay -->
+  <path d="M240,305 L330,235 L415,282 L515,212 L620,268 L710,224 L800,275 L800,315 L240,315 Z" fill="#475569" opacity="0.58"/>
+  <path d="M310,315 L420,255 L525,295 L635,245 L750,295 L800,278 L800,320 L310,320 Z" fill="#1e293b" opacity="0.72"/>
+  <!-- Sea & Naf River convergence -->
+  <rect y="312" width="800" height="175" fill="url(#sea8)"/>
+  <!-- Sun reflection on water -->
+  <g fill="#fde047" opacity="0.58">
+    <ellipse cx="480" cy="332" rx="68" ry="6"/>
+    <ellipse cx="480" cy="355" rx="52" ry="5"/>
+    <ellipse cx="480" cy="380" rx="38" ry="4"/>
+    <ellipse cx="480" cy="408" rx="25" ry="3"/>
+  </g>
+  <!-- Southernmost sandy peninsula tip (Shahporir Dwip) -->
+  <path d="M0,415 Q210,400 390,445 Q470,468 415,495 Q250,535 0,555 Z" fill="#e6be8a"/>
+  <path d="M0,455 Q240,468 450,515 Q620,545 800,520 L800,600 L0,600 Z" fill="#d9a86c"/>
+  <!-- Foam along the southernmost tip -->
+  <path d="M0,415 Q210,400 390,445 Q470,468 415,495" fill="none" stroke="#ffffff" stroke-width="5" opacity="0.85"/>
+  <!-- Silhouette of boat near horizon -->
+  <path d="M625,368 L685,368 L674,380 L634,380 Z" fill="#0f172a"/>
+  <line x1="655" y1="368" x2="655" y2="342" stroke="#0f172a" stroke-width="2.5"/>
+  <!-- Distant coastal palms on peninsula -->
+  <g stroke="#1e293b" stroke-width="5" fill="none">
+    <path d="M95,460 Q105,395 118,355"/>
+    <path d="M145,470 Q152,415 160,382"/>
+  </g>
+  <g fill="#0f172a">
+    <circle cx="118" cy="355" r="14"/>
+    <circle cx="160" cy="382" r="11"/>
+  </g>
+</svg>
